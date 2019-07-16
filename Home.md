@@ -12,7 +12,7 @@ Game flow is similar to "bed wars" in highPixel.
 2. There are 3 kinds of abilities - Passive, on Right Click, on Left Click
 3. some abilities doesn't have passive ability - some abilities doesn't have right click ability - something like that.
 4. To active Right Click Ability or Left Click Ability, players have to pay corresponding stones to their ability.
-5. Players can pay their stones by holding blaze rod in their main hand with having stones in inventory, click LMB or RMB.
+5. Players can pay their stones by clicking LMB or RMB while holding blaze rod in their main hand with having stones in inventory.
 6. the final goal is to break core of other teams - the final one team becomes winner.
 
 # Is there a chance of lagging?
