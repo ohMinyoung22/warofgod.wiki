@@ -17,6 +17,8 @@ Game flow is similar with "bed wars" in highPixel.
 
 # Is there a chance of lagging?
 gameMap is restored just before game is started - because used map must be messy.
+
+
 so, Unfortunately, yes. If your gameMap is big, pasting your map to inGame may cause lag.
 So You have to choose the appropriate map for your computer's specifications.
 
