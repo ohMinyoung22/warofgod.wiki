@@ -1,5 +1,5 @@
 # What the plugin is about?
-warOfGod plugin provides you **Automatic game-logic, up to 8 channel - up to 8 teams per channel** war of god minigame system.
+warOfGod plugin provides you **Automatic game-logic, up to 8 channel - up to 8 teams per channel** War of God minigame system.
 
 
 All you need to do is register Channel, register team, and register locations(Details are given Here). 
