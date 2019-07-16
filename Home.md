@@ -16,7 +16,7 @@ Game flow is similar to "bed wars" in highPixel.
 6. the final goal is to break core of other teams - the final one team becomes winner.
 
 # Is there a chance of lagging?
-gameMap is restored just before game is started - because used map must be messy.
+gameMap is restored just before game starts - because used map must be messy.
 
 
 so, Unfortunately, yes. If your gameMap is big, pasting your map to ingame may cause lag.
