@@ -6,7 +6,7 @@ All you need to do is register Channel, register team, and register locations(De
 ## What is warOfGod?
 War of God is minigame which was developed by Heptagram.
 
-Game flow is similar with "bed wars" in highPixel.
+Game flow is similar to "bed wars" in highPixel.
 
 1. Ability and Team will be given to each participant.
 2. There are 3 kinds of abilities - Passive, on Right Click, on Left Click
