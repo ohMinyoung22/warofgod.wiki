@@ -13,6 +13,6 @@
 4. click generate button and done.
 
 - max member: required member to game start and maximum member to join one channel.
-- min member: required minium member to maintain progressing game. if ingame member count is less than min member, game will be forcestopped
+- min member: required minium member to maintain progressing game. if ingame member count is less than min member count, game will be forcestopped
 
 # Generate team
