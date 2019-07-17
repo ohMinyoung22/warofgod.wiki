@@ -9,9 +9,9 @@ War of God is minigame which was developed by Heptagram.
 Game flow is similar to "bed wars" in highPixel.
 
 1. Ability and Team will be given to each participant.
-2. There are 3 kinds of abilities - Passive, on Right Click, on Left Click
-3. some abilities doesn't have passive ability - some abilities doesn't have right click ability - something like that.
-4. To active Right Click Ability or Left Click Ability, players have to pay corresponding stones to their ability.
+2. There are 3 kinds of skills - Passive, on Right Click, on Left Click
+3. some abilities doesn't have passive skill - some abilities doesn't have right click skill - something like that.
+4. To active Right Click skill or Left Click skill, players have to pay corresponding stones to their skill.
 5. Players can pay their stones by clicking LMB or RMB while holding blaze rod in their main hand with having stones in inventory.
 6. the final goal is to break core of other teams - the final one team becomes winner.
 
